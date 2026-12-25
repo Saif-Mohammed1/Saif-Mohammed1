@@ -15,14 +15,14 @@ English B1+, Arabic native. Open to remote roles, 40 hours a week.
 ## Work
 
 ### SaaS E-Commerce Server · NestJS 11, PostgreSQL, Redis
-Multi-tenant platform where one codebase runs many storefronts. Tenant isolation enforced in PostgreSQL with row-level security, subscription plan enforcement, Stripe webhook outbox with checkout idempotency, BullMQ queues with eight consumers. 161 migrations, 28 modules, 18 unit spec files and 5 end-to-end suites across 92 commits.
+Multi-tenant platform where one codebase runs many storefronts. Tenant isolation enforced in PostgreSQL with row-level security, subscription plan enforcement, Stripe webhook outbox with checkout idempotency, BullMQ queues with eight consumers. 161 migrations, 28 modules, 92 commits, with GitHub Actions running install, lint, type-check and build on every push.
 <sub>Private repository. Happy to walk through it in an interview.</sub>
 
 ### [modern-shop-platform](https://github.com/Saif-Mohammed1/modern-shop-platform) · Next.js 15, Apollo GraphQL, PostgreSQL
 Open-source storefront platform. MIT licensed, 47 stars, 316 commits. 38 migrations, 13 repositories over a shared transactional base class, 17 services, 12 GraphQL resolvers over a 49-route REST API, a 122-file React component layer, JWT rotation and TOTP 2FA.
 
 ### birds-store · Next.js, Mongoose, Cloudinary
-Livestock marketplace with auctions, reservations, incubation tracking, admin tooling and SEO metadata. Six test suites covering admin, database, shop, reservation, incubation and SEO.
+Livestock marketplace with auctions, reservations, incubation tracking, admin tooling and SEO metadata. Six test files covering admin, database, shop, reservation, incubation and SEO.
 <sub>Private repository.</sub>
 
 ### Ri'aya · Next.js, Mongoose, next-intl
@@ -43,4 +43,4 @@ TypeScript · NestJS · Next.js · React · Apollo GraphQL · PostgreSQL · Knex
 
 ## Currently
 
-Adding CI and wider test coverage to the projects above, and learning AWS by deploying a real service instead of only a platform.
+Repairing the test suites in the projects above and adding them to CI, and learning AWS by deploying a real service instead of only a platform.
