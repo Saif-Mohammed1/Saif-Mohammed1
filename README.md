@@ -38,7 +38,7 @@ Arabic RTL medical dashboard. Patients grant doctors access to specific sections
 
 TypeScript · NestJS · Next.js 15/16 · React 19 · Apollo GraphQL · PostgreSQL · Knex · Redis · Bull queues · Mongoose · TanStack Query · Zustand · Tailwind CSS · Docker · Jest · Vitest · GitHub Actions
 
-I use AI coding tools daily as part of my workflow, including repo-level AI instructions and skills, with architectural decisions and code review in my own hands.
+I use AI coding tools daily as part of my workflow — mainly Antigravity, and Claude when needed — including repo-level AI instructions and skills, with architectural decisions and code review in my own hands.
 
 ## Currently
 
