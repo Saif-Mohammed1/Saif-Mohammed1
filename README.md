@@ -4,7 +4,7 @@
 
 Bani Suwayf, Egypt · Remote · [saiff.mohammed1@gmail.com](mailto:saiff.mohammed1@gmail.com) · [GitHub](https://github.com/Saif-Mohammed1) · [Portfolio](https://saif-mohammed.vercel.app) · [LinkedIn](https://linkedin.com/in/saif-mohammed1)
 
-I build complete applications on my own, end to end, in TypeScript: database schema, backend services, API, authentication, admin interface, deployment. Three years of it, full-time since May 2024.
+I build complete applications on my own, end to end, in TypeScript: database schema, backend services, API, authentication, admin interface, deployment. Building applications since 2023, full-time and self-directed since May 2024.
 
 Most of that time has gone into two problems that decide whether a product survives: who can see what, and what happens when the second customer arrives. That is why my work leans on multi-tenant isolation, JWT rotation, two-factor authentication and rate limiting rather than on landing pages.
 
@@ -15,7 +15,7 @@ English B1+, Arabic native. Open to remote roles, 40 hours a week.
 ## Work
 
 ### SaaS E-Commerce Server · NestJS 11, PostgreSQL, Redis
-Multi-tenant platform where one codebase runs many storefronts. Tenant isolation enforced in PostgreSQL with row-level security, subscription plan enforcement, Stripe webhook outbox with checkout idempotency, BullMQ queues with eight consumers. 161 migrations, 28 modules, 92 commits, with GitHub Actions running install, lint, type-check and build on every push.
+Multi-tenant platform where one codebase runs many storefronts. Tenant isolation enforced in PostgreSQL with row-level security, subscription plan enforcement, Stripe webhook outbox with checkout idempotency, Bull queues on Redis for webhooks, emails, notifications and subscription jobs. 161 migrations, 28 modules, 92 commits, with GitHub Actions running install, lint, type-check and build on every push.
 <sub>Private repository. Happy to walk through it in an interview.</sub>
 
 ### [modern-shop-platform](https://github.com/Saif-Mohammed1/modern-shop-platform) · Next.js 15, Apollo GraphQL, PostgreSQL
@@ -29,18 +29,17 @@ Livestock marketplace with auctions, reservations, incubation tracking, admin to
 Arabic RTL medical dashboard. Patients grant doctors access to specific sections of a record and nothing else. Full Arabic and English localisation.
 <sub>Private repository.</sub>
 
-### [queryBuilder](https://github.com/Saif-Mohammed1/queryBuilder) · TypeScript, Knex
-Turns a query string into safe, paginated SQL: whitelisted filters and sorts, joins with JSON aggregation, full-text search, pagination metadata.
-
-### fashFlash · Next.js, Mongoose, NextAuth, Stripe
-Multi-role commerce application with customer and admin flows, Stripe checkout, Cloudinary uploads, Docker. 60 commits.
+### Open-source utilities · TypeScript
+[queryBuilder](https://github.com/Saif-Mohammed1/queryBuilder) (8 stars) for safe paginated SQL with Knex, [rate-limit](https://github.com/Saif-Mohammed1/rate-limit) Redis/Lua middleware for Express and GraphQL, and [axios-config](https://github.com/Saif-Mohammed1/axios-config), a type-safe API client with automatic token refresh.
 
 ---
 
 ## Tools I reach for
 
-TypeScript · NestJS · Next.js · React · Apollo GraphQL · PostgreSQL · Knex · Redis · Mongoose · Docker · Jest · Tailwind CSS
+TypeScript · NestJS · Next.js 15/16 · React 19 · Apollo GraphQL · PostgreSQL · Knex · Redis · Bull queues · Mongoose · TanStack Query · Zustand · Tailwind CSS · Docker · Jest · Vitest · GitHub Actions
+
+I use AI coding tools daily as part of my workflow, including repo-level AI instructions and skills, with architectural decisions and code review in my own hands.
 
 ## Currently
 
-Repairing the test suites in the projects above and adding them to CI, and learning AWS by deploying a real service instead of only a platform.
+Strengthening test coverage and CI across my repositories, and learning AWS by deploying a real service instead of only a platform.
